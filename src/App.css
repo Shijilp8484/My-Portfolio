@@ -1,0 +1,17 @@
+.app {
+    min-height: 100vh;
+    position: relative;
+}
+
+main {
+    position: relative;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    body {
+        cursor: auto;
+    }
+}
+
+
